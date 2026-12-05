@@ -1,0 +1,12 @@
+name: MineStarGuard
+main: pl.minestar.guard.GuardPlugin
+version: '${project.version}'
+api-version: '1.21'
+authors: [n_2_]
+description: Anty-lag, anty-spam, anty-reklama, anty-bot (MineStar).
+depend: [MineStarCore]
+commands:
+  lag: {description: TPS i pamiec}
+  clearlag: {description: Wyczysc przedmioty z ziemi}
+permissions:
+  minestar.guard.bypass: {default: op}

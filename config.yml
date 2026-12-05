@@ -1,0 +1,10 @@
+# MineStarAC - autor: n_2_
+punish-vl: 40            # po tylu punktach: komenda kary
+punish-command: "kick %player% &cMineStarAC: nieuczciwa gra"
+vl-decay-per-minute: 5
+setback: true
+speed:  { enabled: true, max-horizontal: 0.75, buffer: 6 }    # blokow/ruch (sprint+skok+SPEED I)
+fly:    { enabled: true, max-air-ticks: 24, buffer: 4 }
+reach:  { enabled: true, max: 3.6 }
+aura:   { enabled: true, max-angle: 95, multi-targets: 3 }
+clicker: { enabled: true, max-cps: 21 }

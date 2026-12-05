@@ -1,0 +1,6 @@
+# MineStarCoinflip - autor: n_2_
+min-bet: 50
+max-bet: 100000
+tax-percent: 5            # podatek pobierany od puli
+broadcast-from: 1000      # ogloszenie na czacie od tej kwoty
+animation-ticks: 40

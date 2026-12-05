@@ -1,0 +1,26 @@
+name: MineStarSkyPvP
+main: pl.minestar.skypvp.SkyPvPPlugin
+version: '${project.version}'
+api-version: '1.21'
+authors: [n_2_]
+description: SkyPvP dla serwera MineStar (walka, kity, sklep, bounty, areny). Autor n_2_.
+depend: [MineStarCore]
+softdepend: [MineStarMap]
+commands:
+  spawn: {description: Teleport na spawn}
+  setspawn: {description: Ustaw spawn}
+  arena: {description: Wejdz na arene PvP}
+  kit: {description: Zestawy, aliases: [kity, kits]}
+  shop: {description: Sklep za monety, aliases: [sklep]}
+  stats: {description: Statystyki gracza, aliases: [staty]}
+  coins: {description: Twoje monety, aliases: [monety]}
+  pay: {description: Przelej monety, usage: "/<command> <gracz> <ilosc>"}
+  top: {description: Ranking, usage: "/<command> [kills|deaths|streak|coins]"}
+  bounty: {description: Nagroda za glowe gracza, usage: "/<command> <gracz> <ilosc>"}
+  daily: {description: Nagroda dzienna}
+  ms: {description: Komendy MineStar, usage: "/<command> [reload|about|refill|givecoins|setcoins]"}
+permissions:
+  minestar.admin: {default: op}
+  minestar.build: {description: Budowanie na spawnie i arenie bez ograniczen, default: op}
+  minestar.kit.wojownik: {default: false}
+  minestar.kit.vip: {default: false}

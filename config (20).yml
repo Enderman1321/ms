@@ -1,0 +1,4 @@
+# MineStarMap - autor: n_2_
+auto-build: true      # buduje mape przy pierwszym starcie
+built: false
+blocks-per-tick: 6000 # zmniejsz, jesli serwer laguje podczas budowy

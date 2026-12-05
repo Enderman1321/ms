@@ -1,0 +1,12 @@
+name: MineStarAC
+main: pl.minestar.ac.ACPlugin
+version: '${project.version}'
+api-version: '1.21'
+authors: [n_2_]
+description: Wlasny anticheat MineStar (speed, fly, reach, killaura, autoclicker).
+depend: [MineStarCore]
+commands:
+  ac: {description: Panel anticheata, usage: "/<command> alerts|vl <gracz>|reset <gracz>"}
+permissions:
+  minestar.ac.alerts: {default: op}
+  minestar.ac.bypass: {default: false}

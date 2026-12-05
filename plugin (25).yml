@@ -1,0 +1,11 @@
+name: MineStarUpgrades
+main: pl.minestar.upgrades.UpgradesPlugin
+version: '${project.version}'
+api-version: '1.21'
+authors: [n_2_]
+description: Ulepszenia za monety - po kupnie poziomu sam tworzy sie set MineStar do odbioru.
+depend: [MineStarCore]
+commands:
+  ulepszenia: {description: Menu ulepszen i setow MineStar, aliases: [upgrades, sety], usage: "/<command>"}
+permissions:
+  minestar.upgrades.admin: {default: op}

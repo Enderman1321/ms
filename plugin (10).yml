@@ -1,0 +1,9 @@
+name: MineStarCrates
+main: pl.minestar.crates.CratesPlugin
+version: '${project.version}'
+api-version: '1.21'
+authors: [n_2_]
+description: Skrzynki z kluczami MineStar.
+depend: [MineStarCore]
+commands:
+  crate: {description: Skrzynki, aliases: [crates, klucze], usage: "/<command> keys|give <gracz> <skrzynka> <ilosc>|set <skrzynka>|remove"}

@@ -1,0 +1,14 @@
+name: MineStarMap
+main: pl.minestar.map.MapPlugin
+version: '${project.version}'
+api-version: '1.21'
+authors: [n_2_]
+description: Generator mapy spawnu i areny SkyPvP dla MineStar. Autor n_2_.
+depend: [MineStarCore]
+commands:
+  mapbuild:
+    description: Zbuduj mape (spawn, arena, all)
+    usage: "/<command> <spawn|arena|all>"
+  mapgo:
+    description: Teleport na mape
+    usage: "/<command> <spawn|arena>"

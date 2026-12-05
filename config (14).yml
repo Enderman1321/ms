@@ -1,0 +1,31 @@
+# MineStarEssentials - autor: n_2_
+teleport:
+  warmup: 3             # sekundy odliczania (0 = natychmiast)
+  request-seconds: 60   # waznosc prosby /tpa
+
+homes:
+  default: 2            # limit domow; wiecej: permisja minestar.essentials.homes.<liczba>
+
+fly:
+  disable-on-pvp: true
+
+messages:
+  join: "&8[&a+&8] &7%player%"
+  quit: "&8[&c-&8] &7%player%"
+
+chat:
+  format: "%prefix%&7%player% &8» &f"
+  # Pierwsza pasujaca permisja wygrywa (kolejnosc od gory)
+  prefixes:
+    owner:
+      permission: minestar.rank.owner
+      prefix: "&4&lOWNER &r"
+    admin:
+      permission: minestar.rank.admin
+      prefix: "&c&lADMIN &r"
+    mod:
+      permission: minestar.rank.mod
+      prefix: "&2&lMOD &r"
+    vip:
+      permission: minestar.rank.vip
+      prefix: "&d&lVIP &r"

@@ -1,0 +1,22 @@
+# MineStarCrates - autor: n_2_
+# Klucze to liczniki w statystykach (key_<skrzynka>). Admin: /crate give <gracz> <skrzynka> <ilosc>
+# Ustaw skrzynke: patrz na blok i /crate set <skrzynka>. PPM na blok = otwarcie (zuzywa 1 klucz).
+# Nagrody: coins:ILE:WAGA | item:MATERIAL:ILE:WAGA | cmd:KOMENDA(%player%):WAGA
+crates:
+  common:
+    name: "&aSkrzynka zwykla"
+    rewards:
+      - "coins:100:40"
+      - "item:GOLDEN_APPLE:3:25"
+      - "item:ENDER_PEARL:4:20"
+      - "item:DIAMOND_SWORD:1:10"
+      - "coins:500:5"
+  rare:
+    name: "&6Skrzynka rzadka"
+    rewards:
+      - "coins:400:40"
+      - "item:DIAMOND_CHESTPLATE:1:20"
+      - "item:GOLDEN_APPLE:10:25"
+      - "item:NETHERITE_INGOT:1:10"
+      - "coins:2000:5"
+locations: {}

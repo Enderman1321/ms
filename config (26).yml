@@ -1,0 +1,44 @@
+# MineStarUpgrades - autor: n_2_
+# Kazdy poziom ma cene i set. Po kupnie set tworzy sie automatycznie i mozna go odbierac w menu.
+# Format przedmiotu: MATERIAL:ILOSC:ENCHANT=LV,ENCHANT=LV:Nazwa
+claim-cooldown-seconds: 600     # co ile mozna odebrac set (0 = bez limitu)
+title: "&8Ulepszenia MineStar"
+levels:
+  1:
+    name: "&7Set Zelazny MineStar"
+    icon: IRON_CHESTPLATE
+    price: 0
+    items:
+      - "IRON_SWORD:1:SHARPNESS=1:&7MineStar Miecz I"
+      - "IRON_HELMET:1:PROTECTION=1:&7MineStar Helm I"
+      - "IRON_CHESTPLATE:1:PROTECTION=1:&7MineStar Klata I"
+      - "IRON_LEGGINGS:1:PROTECTION=1:&7MineStar Spodnie I"
+      - "IRON_BOOTS:1:PROTECTION=1:&7MineStar Buty I"
+      - "COOKED_BEEF:16"
+  2:
+    name: "&bSet Diamentowy MineStar"
+    icon: DIAMOND_CHESTPLATE
+    price: 1500
+    items:
+      - "DIAMOND_SWORD:1:SHARPNESS=2:&bMineStar Miecz II"
+      - "DIAMOND_HELMET:1:PROTECTION=2:&bMineStar Helm II"
+      - "DIAMOND_CHESTPLATE:1:PROTECTION=2:&bMineStar Klata II"
+      - "DIAMOND_LEGGINGS:1:PROTECTION=2:&bMineStar Spodnie II"
+      - "DIAMOND_BOOTS:1:PROTECTION=2:&bMineStar Buty II"
+      - "GOLDEN_APPLE:4"
+      - "BOW:1:POWER=2:&bMineStar Luk II"
+      - "ARROW:32"
+  3:
+    name: "&dSet Legendarny MineStar"
+    icon: NETHERITE_CHESTPLATE
+    price: 6000
+    items:
+      - "NETHERITE_SWORD:1:SHARPNESS=4,UNBREAKING=3:&dMineStar Miecz III"
+      - "NETHERITE_HELMET:1:PROTECTION=3,UNBREAKING=3:&dMineStar Helm III"
+      - "NETHERITE_CHESTPLATE:1:PROTECTION=3,UNBREAKING=3:&dMineStar Klata III"
+      - "NETHERITE_LEGGINGS:1:PROTECTION=3,UNBREAKING=3:&dMineStar Spodnie III"
+      - "NETHERITE_BOOTS:1:PROTECTION=3,UNBREAKING=3:&dMineStar Buty III"
+      - "GOLDEN_APPLE:8"
+      - "ENDER_PEARL:4"
+      - "BOW:1:POWER=4,PUNCH=1:&dMineStar Luk III"
+      - "ARROW:64"

@@ -1,0 +1,320 @@
+name: MineStarEssentials
+main: pl.minestar.essentials.EssentialsPlugin
+version: '${project.version}'
+api-version: '1.21'
+authors: [n_2_]
+description: Wlasny Essentials pod SkyPvP serwera MineStar. Autor n_2_.
+depend: [MineStarCore]
+commands:
+  gm:
+    description: gm (MineStar Essentials)
+    usage: "/<command> <s|c|a|sp> [gracz]"
+    aliases: [gamemode]
+  fly:
+    description: fly (MineStar Essentials)
+    usage: "/<command> [gracz]"
+  heal:
+    description: heal (MineStar Essentials)
+    usage: "/<command> [gracz]"
+  feed:
+    description: feed (MineStar Essentials)
+    usage: "/<command> [gracz]"
+  god:
+    description: god (MineStar Essentials)
+    usage: "/<command> [gracz]"
+  vanish:
+    description: vanish (MineStar Essentials)
+    usage: "/<command>"
+    aliases: [v]
+  speed:
+    description: speed (MineStar Essentials)
+    usage: "/<command> <1-10> [gracz]"
+  clear:
+    description: clear (MineStar Essentials)
+    usage: "/<command> [gracz]"
+    aliases: [ci]
+  repair:
+    description: repair (MineStar Essentials)
+    usage: "/<command> [all]"
+    aliases: [fix]
+  hat:
+    description: hat (MineStar Essentials)
+    usage: "/<command>"
+  invsee:
+    description: invsee (MineStar Essentials)
+    usage: "/<command> <gracz>"
+  ec:
+    description: ec (MineStar Essentials)
+    usage: "/<command> [gracz]"
+    aliases: [enderchest]
+  day:
+    description: day (MineStar Essentials)
+    usage: "/<command>"
+  night:
+    description: night (MineStar Essentials)
+    usage: "/<command>"
+  ping:
+    description: ping (MineStar Essentials)
+    usage: "/<command> [gracz]"
+  sethome:
+    description: sethome (MineStar Essentials)
+    usage: "/<command> [nazwa]"
+  home:
+    description: home (MineStar Essentials)
+    usage: "/<command> [nazwa]"
+  delhome:
+    description: delhome (MineStar Essentials)
+    usage: "/<command> <nazwa>"
+  homes:
+    description: homes (MineStar Essentials)
+    usage: "/<command>"
+  setwarp:
+    description: setwarp (MineStar Essentials)
+    usage: "/<command> <nazwa>"
+  warp:
+    description: warp (MineStar Essentials)
+    usage: "/<command> [nazwa]"
+  delwarp:
+    description: delwarp (MineStar Essentials)
+    usage: "/<command> <nazwa>"
+  warps:
+    description: warps (MineStar Essentials)
+    usage: "/<command>"
+  tpa:
+    description: tpa (MineStar Essentials)
+    usage: "/<command> <gracz>"
+  tpahere:
+    description: tpahere (MineStar Essentials)
+    usage: "/<command> <gracz>"
+  tpaccept:
+    description: tpaccept (MineStar Essentials)
+    usage: "/<command>"
+    aliases: [tpyes]
+  tpdeny:
+    description: tpdeny (MineStar Essentials)
+    usage: "/<command>"
+    aliases: [tpno]
+  tpcancel:
+    description: tpcancel (MineStar Essentials)
+    usage: "/<command>"
+  back:
+    description: back (MineStar Essentials)
+    usage: "/<command>"
+  tp:
+    description: tp (MineStar Essentials)
+    usage: "/<command> <gracz>"
+  tphere:
+    description: tphere (MineStar Essentials)
+    usage: "/<command> <gracz>"
+  msg:
+    description: msg (MineStar Essentials)
+    usage: "/<command> <gracz> <wiadomosc>"
+    aliases: [tell, w, m, pw]
+  r:
+    description: r (MineStar Essentials)
+    usage: "/<command> <wiadomosc>"
+    aliases: [reply]
+  bc:
+    description: bc (MineStar Essentials)
+    usage: "/<command> <wiadomosc>"
+    aliases: [broadcast]
+  ignore:
+    description: ignore (MineStar Essentials)
+    usage: "/<command> <gracz>"
+  kick:
+    description: kick (MineStar Essentials)
+    usage: "/<command> <gracz> [powod]"
+  ban:
+    description: ban (MineStar Essentials)
+    usage: "/<command> <gracz> [czas|perm] [powod]"
+  unban:
+    description: unban (MineStar Essentials)
+    usage: "/<command> <gracz>"
+  mute:
+    description: mute (MineStar Essentials)
+    usage: "/<command> <gracz> [czas|perm] [powod]"
+  unmute:
+    description: unmute (MineStar Essentials)
+    usage: "/<command> <gracz>"
+  check:
+    description: check (MineStar Essentials)
+    usage: "/<command> <gracz>"
+permissions:
+  minestar.essentials.*:
+    description: Wszystkie komendy Essentials
+    default: op
+    children:
+      minestar.essentials.gm: true
+      minestar.essentials.fly: true
+      minestar.essentials.heal: true
+      minestar.essentials.feed: true
+      minestar.essentials.god: true
+      minestar.essentials.vanish: true
+      minestar.essentials.speed: true
+      minestar.essentials.clear: true
+      minestar.essentials.repair: true
+      minestar.essentials.hat: true
+      minestar.essentials.invsee: true
+      minestar.essentials.ec: true
+      minestar.essentials.day: true
+      minestar.essentials.night: true
+      minestar.essentials.ping: true
+      minestar.essentials.sethome: true
+      minestar.essentials.home: true
+      minestar.essentials.delhome: true
+      minestar.essentials.homes: true
+      minestar.essentials.setwarp: true
+      minestar.essentials.warp: true
+      minestar.essentials.delwarp: true
+      minestar.essentials.warps: true
+      minestar.essentials.tpa: true
+      minestar.essentials.tpahere: true
+      minestar.essentials.tpaccept: true
+      minestar.essentials.tpdeny: true
+      minestar.essentials.tpcancel: true
+      minestar.essentials.back: true
+      minestar.essentials.tp: true
+      minestar.essentials.tphere: true
+      minestar.essentials.msg: true
+      minestar.essentials.r: true
+      minestar.essentials.bc: true
+      minestar.essentials.ignore: true
+      minestar.essentials.kick: true
+      minestar.essentials.ban: true
+      minestar.essentials.unban: true
+      minestar.essentials.mute: true
+      minestar.essentials.unmute: true
+      minestar.essentials.check: true
+      minestar.essentials.bypass: true
+      minestar.essentials.vanish.see: true
+      minestar.essentials.punish.exempt: true
+      minestar.essentials.ignore.exempt: true
+      minestar.essentials.chat.color: true
+      minestar.essentials.back.death: true
+      minestar.essentials.fly.pvp: true
+      minestar.essentials.homes.unlimited: true
+      minestar.essentials.gm.others: true
+      minestar.essentials.fly.others: true
+      minestar.essentials.heal.others: true
+      minestar.essentials.feed.others: true
+      minestar.essentials.god.others: true
+      minestar.essentials.speed.others: true
+      minestar.essentials.clear.others: true
+      minestar.essentials.ec.others: true
+      minestar.essentials.ping.others: true
+  minestar.essentials.gm:
+    default: op
+  minestar.essentials.fly:
+    default: op
+  minestar.essentials.heal:
+    default: op
+  minestar.essentials.feed:
+    default: op
+  minestar.essentials.god:
+    default: op
+  minestar.essentials.vanish:
+    default: op
+  minestar.essentials.speed:
+    default: op
+  minestar.essentials.clear:
+    default: op
+  minestar.essentials.repair:
+    default: op
+  minestar.essentials.hat:
+    default: op
+  minestar.essentials.invsee:
+    default: op
+  minestar.essentials.ec:
+    default: true
+  minestar.essentials.day:
+    default: op
+  minestar.essentials.night:
+    default: op
+  minestar.essentials.ping:
+    default: true
+  minestar.essentials.sethome:
+    default: true
+  minestar.essentials.home:
+    default: true
+  minestar.essentials.delhome:
+    default: true
+  minestar.essentials.homes:
+    default: true
+  minestar.essentials.setwarp:
+    default: op
+  minestar.essentials.warp:
+    default: true
+  minestar.essentials.delwarp:
+    default: op
+  minestar.essentials.warps:
+    default: true
+  minestar.essentials.tpa:
+    default: true
+  minestar.essentials.tpahere:
+    default: true
+  minestar.essentials.tpaccept:
+    default: true
+  minestar.essentials.tpdeny:
+    default: true
+  minestar.essentials.tpcancel:
+    default: true
+  minestar.essentials.back:
+    default: true
+  minestar.essentials.tp:
+    default: op
+  minestar.essentials.tphere:
+    default: op
+  minestar.essentials.msg:
+    default: true
+  minestar.essentials.r:
+    default: true
+  minestar.essentials.bc:
+    default: op
+  minestar.essentials.ignore:
+    default: true
+  minestar.essentials.kick:
+    default: op
+  minestar.essentials.ban:
+    default: op
+  minestar.essentials.unban:
+    default: op
+  minestar.essentials.mute:
+    default: op
+  minestar.essentials.unmute:
+    default: op
+  minestar.essentials.check:
+    default: op
+  minestar.essentials.bypass:
+    default: op
+  minestar.essentials.vanish.see:
+    default: op
+  minestar.essentials.punish.exempt:
+    default: op
+  minestar.essentials.ignore.exempt:
+    default: op
+  minestar.essentials.chat.color:
+    default: op
+  minestar.essentials.back.death:
+    default: op
+  minestar.essentials.fly.pvp:
+    default: op
+  minestar.essentials.homes.unlimited:
+    default: op
+  minestar.essentials.gm.others:
+    default: op
+  minestar.essentials.fly.others:
+    default: op
+  minestar.essentials.heal.others:
+    default: op
+  minestar.essentials.feed.others:
+    default: op
+  minestar.essentials.god.others:
+    default: op
+  minestar.essentials.speed.others:
+    default: op
+  minestar.essentials.clear.others:
+    default: op
+  minestar.essentials.ec.others:
+    default: op
+  minestar.essentials.ping.others:
+    default: op

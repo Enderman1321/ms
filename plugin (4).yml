@@ -1,0 +1,9 @@
+name: MineStarCoinflip
+main: pl.minestar.coinflip.CoinflipPlugin
+version: '${project.version}'
+api-version: '1.21'
+authors: [n_2_]
+description: Coinflip za monety MineStar (GUI, podatek, animacja).
+depend: [MineStarCore]
+commands:
+  coinflip: {description: Coinflip, aliases: [cf], usage: "/<command> [stworz <kwota> | anuluj]"}

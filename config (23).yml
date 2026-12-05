@@ -1,0 +1,144 @@
+# MineStarSkyPvP v2 - autor: n_2_
+safe-worlds: [minestar_spawn]     # caly swiat = strefa bez PvP
+arena-worlds: [minestar_arena]    # swiat areny PvP
+spawn-protection-radius: 25       # dla innych swiatow, gdy ustawisz /setspawn
+teleport-on-join: true
+combat-tag-seconds: 15
+combat-allowed-commands: [msg, r, w, tell, m]
+start-coins: 100
+kill-reward: 25
+assist-reward: 8
+assist-window-seconds: 10
+anti-farm-seconds: 120
+killstreak-bonus-per-kill: 2
+killstreak-bonus-max: 30
+killstreak-broadcast-every: 5
+bounty-min: 50
+heal-on-kill: true
+drop-items-on-death: true
+first-join-kit: starter
+respawn-kit: ""
+kits-in-arena: false
+join-title: "&b&lMINESTAR"
+join-subtitle: "&7SkyPvP"
+
+arena:
+  entry-protection-seconds: 5
+  block-lifetime-seconds: 45      # postawione bloki znikaja (0 = wylaczone)
+  only-break-placed: true         # mozna niszczyc tylko bloki postawione przez graczy
+  max-build-y: 320
+
+pads:
+  arena-block: EMERALD_BLOCK      # wejscie na arene
+  jump-block: SLIME_BLOCK
+  jump-forward: 1.2
+  jump-up: 0.9
+
+daily:
+  base: 100
+  per-streak-day: 25
+  max-bonus: 250
+
+chests:
+  enabled: true
+  refill-seconds: 300
+  warn-seconds: 10
+  items-min: 3
+  items-max: 7
+  # MATERIAL:min-max:waga[:ENCH=LV]
+  loot:
+    - "COBBLESTONE:16-48:10"
+    - "OAK_PLANKS:16-48:8"
+    - "COOKED_BEEF:4-12:8"
+    - "GOLDEN_APPLE:1-2:4"
+    - "ENDER_PEARL:1-2:3"
+    - "ARROW:8-24:6"
+    - "BOW:1-1:3:POWER=1"
+    - "IRON_SWORD:1-1:4"
+    - "IRON_CHESTPLATE:1-1:3"
+    - "DIAMOND_SWORD:1-1:1:SHARPNESS=1"
+    - "DIAMOND_HELMET:1-1:1"
+    - "TNT:1-3:2"
+    - "WATER_BUCKET:1-1:2"
+    - "SNOWBALL:8-16:4"
+
+tab:
+  header: "&b&lMINESTAR &7SkyPvP\\n&7Online: &f%online%"
+  footer: "&7Ping: &f%ping%ms &8| &7Autor: &fn_2_"
+
+scoreboard:
+  title: "&b&lMINESTAR"
+  lines:
+    - "&8&m-------------"
+    - "&7Gracz: &f%player%"
+    - "&7Monety: &e%coins%"
+    - ""
+    - "&7Zabojstwa: &a%kills%"
+    - "&7Smierci: &c%deaths%"
+    - "&7K/D: &f%kdr%"
+    - "&7Killstreak: &6%streak%"
+    - "&7Nagroda: %bounty%"
+    - " "
+    - "&7Strefa: %zone%"
+    - "&7Walka: %combat%"
+    - "&7Online: &b%online%"
+    - "&8&m-------------&r"
+
+# Format przedmiotu: MATERIAL:ILOSC:ENCHANT=POZIOM,ENCHANT=POZIOM
+kits:
+  starter:
+    name: "&aStarter"
+    icon: IRON_SWORD
+    cooldown: 600
+    items:
+      - "STONE_SWORD:1:SHARPNESS=1"
+      - "LEATHER_HELMET:1"
+      - "LEATHER_CHESTPLATE:1"
+      - "LEATHER_LEGGINGS:1"
+      - "LEATHER_BOOTS:1"
+      - "COOKED_BEEF:16"
+      - "COBBLESTONE:32"
+  wojownik:
+    name: "&6Wojownik"
+    icon: DIAMOND_SWORD
+    cooldown: 1800
+    permission: minestar.kit.wojownik
+    items:
+      - "IRON_SWORD:1:SHARPNESS=2"
+      - "IRON_HELMET:1:PROTECTION=1"
+      - "IRON_CHESTPLATE:1:PROTECTION=1"
+      - "IRON_LEGGINGS:1:PROTECTION=1"
+      - "IRON_BOOTS:1:PROTECTION=1"
+      - "GOLDEN_APPLE:3"
+      - "BOW:1:POWER=1"
+      - "ARROW:32"
+  vip:
+    name: "&dVIP"
+    icon: DIAMOND_CHESTPLATE
+    cooldown: 3600
+    permission: minestar.kit.vip
+    items:
+      - "DIAMOND_SWORD:1:SHARPNESS=3,UNBREAKING=2"
+      - "DIAMOND_HELMET:1:PROTECTION=2"
+      - "DIAMOND_CHESTPLATE:1:PROTECTION=2"
+      - "DIAMOND_LEGGINGS:1:PROTECTION=2"
+      - "DIAMOND_BOOTS:1:PROTECTION=2"
+      - "GOLDEN_APPLE:8"
+      - "ENDER_PEARL:4"
+
+shop:
+  title: "&8Sklep MineStar"
+  items:
+    cobble:    { slot: 10, material: COBBLESTONE, amount: 64, price: 20 }
+    wood:      { slot: 11, material: OAK_PLANKS, amount: 64, price: 30 }
+    food:      { slot: 12, material: COOKED_BEEF, amount: 32, price: 40 }
+    gapple:    { slot: 13, material: GOLDEN_APPLE, amount: 3, price: 120 }
+    pearl:     { slot: 14, material: ENDER_PEARL, amount: 2, price: 150 }
+    arrows:    { slot: 15, material: ARROW, amount: 32, price: 50 }
+    tnt:       { slot: 16, material: TNT, amount: 4, price: 200 }
+    sharp:     { slot: 19, material: DIAMOND_SWORD, amount: 1, price: 400, enchants: "SHARPNESS=2" }
+    helmet:    { slot: 20, material: DIAMOND_HELMET, amount: 1, price: 350, enchants: "PROTECTION=1" }
+    chest:     { slot: 21, material: DIAMOND_CHESTPLATE, amount: 1, price: 600, enchants: "PROTECTION=1" }
+    legs:      { slot: 22, material: DIAMOND_LEGGINGS, amount: 1, price: 500, enchants: "PROTECTION=1" }
+    boots:     { slot: 23, material: DIAMOND_BOOTS, amount: 1, price: 350, enchants: "PROTECTION=1" }
+    bow:       { slot: 24, material: BOW, amount: 1, price: 250, enchants: "POWER=2" }

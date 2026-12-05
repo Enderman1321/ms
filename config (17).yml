@@ -1,0 +1,15 @@
+# MineStarGuard - autor: n_2_
+clear-items:
+  enabled: true
+  interval-seconds: 120
+  warn-seconds: 10
+  keep: [DIAMOND, NETHERITE_INGOT]
+entity-limit-per-chunk: 40        # moby/zwierzeta w jednym chunku
+chat:
+  spam-delay-ms: 1200
+  max-caps-percent: 70
+  block-ads: true
+  ad-regex: "(?i)(\\d{1,3}\\.){3}\\d{1,3}|[a-z0-9-]+\\.(pl|com|net|eu|gg|xyz|org|tk)\\b"
+antibot:
+  join-limit: 6                   # max logowan ...
+  per-seconds: 10                 # ... w tylu sekundach (wiecej = blokada chwilowa)

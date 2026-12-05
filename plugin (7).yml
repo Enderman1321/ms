@@ -1,0 +1,7 @@
+name: MineStarCore
+main: pl.minestar.core.MineStarCore
+version: '${project.version}'
+api-version: '1.21'
+authors: [n_2_]
+description: Wspolna biblioteka serwera MineStar (statystyki, ekonomia, wiadomosci). Autor n_2_.
+load: STARTUP

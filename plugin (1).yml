@@ -1,0 +1,9 @@
+name: MineStarClans
+main: pl.minestar.clans.ClansPlugin
+version: '${project.version}'
+api-version: '1.21'
+authors: [n_2_]
+description: Gildie/klany MineStar.
+depend: [MineStarCore]
+commands:
+  clan: {description: Klany, aliases: [gildia, g], usage: "/<command> create|invite|join|leave|kick|disband|info|top|chat"}
